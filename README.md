@@ -1,4 +1,4 @@
-# nep_workbench
+# nep_re
 
 **Pure-Rust Android NetEase Protect (NEP / YiDun) De-virtualization, Structural Recovery & `NEP-IR -> Native ARM64` Compiler Workbench**
 
